@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' blob:; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Increase or Compress Image File Size to KB or MB – JustSize</title>
+  <meta name="description" content="Increase or reduce an image to 100 KB, 200 KB, 1 MB or a custom file size. Convert JPG, PNG and WebP locally in your browser. Free, no uploads or sign-up.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://rocky59487.github.io/just-size/en/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://rocky59487.github.io/just-size/">
+  <link rel="alternate" hreflang="en" href="https://rocky59487.github.io/just-size/en/">
+  <link rel="alternate" hreflang="x-default" href="https://rocky59487.github.io/just-size/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JustSize">
+  <meta property="og:title" content="Increase or Compress Image File Size to KB or MB – JustSize">
+  <meta property="og:description" content="Increase or reduce an image to 100 KB, 200 KB, 1 MB or a custom file size. Convert JPG, PNG and WebP locally in your browser. Free, no uploads or sign-up.">
+  <meta property="og:url" content="https://rocky59487.github.io/just-size/en/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:image" content="https://rocky59487.github.io/just-size/preview-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="JustSize – Change image file size">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../mark.svg">
+  <link rel="apple-touch-icon" href="../touch.png">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"JustSize","url":"https://rocky59487.github.io/just-size/en/","inLanguage":"en","description":"Increase or reduce an image to 100 KB, 200 KB, 1 MB or a custom file size. Convert JPG, PNG and WebP locally in your browser. Free, no uploads or sign-up.","applicationCategory":"MultimediaApplication","operatingSystem":"Any","browserRequirements":"JavaScript, HTML Canvas","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://rocky59487.github.io/just-size/preview-en.png"}</script>
+  <script defer src="../image.js"></script>
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="brand" href="./"><img src="../mark.svg" width="34" height="34" alt="">JustSize</a>
+      <nav aria-label="Links">
+        <a href="../" lang="zh-Hant" hreflang="zh-Hant">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg>
+          繁體中文
+        </a>
+        <a href="https://github.com/rocky59487/just-size" target="_blank" rel="noopener noreferrer" aria-label="View source on GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="git"><path d="M12 .65A11.55 11.55 0 0 0 8.35 23.16c.57.11.79-.24.79-.55v-2.15c-3.22.7-3.9-1.36-3.9-1.36-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.19 1.78 1.19 1.04 1.76 2.71 1.25 3.37.95.1-.75.4-1.25.73-1.54-2.56-.29-5.26-1.28-5.26-5.71 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.81 1.19 1.84 1.19 3.1 0 4.44-2.7 5.42-5.28 5.7.42.36.79 1.06.79 2.14v3.18c0 .31.21.67.8.55A11.55 11.55 0 0 0 12 .65Z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1>Change image file size</h1>
+    <p class="intro">Increase or reduce a photo to the size you need in KB or MB.</p>
+    <noscript>Enable JavaScript to process images on your device.</noscript>
+    <form id="tool" novalidate>
+      <input id="file" type="file" hidden accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp">
+      <div id="drop">
+        <button type="button" id="pick">
+          <span id="empty">
+            <img src="../photo.svg" alt="" width="124" height="98">
+            <span class="invitation"><strong>Choose an image</strong><span class="drag"> or drop it here</span></span>
+            <span class="types">JPG<span>·</span>PNG<span>·</span>WebP</span>
+          </span>
+          <span id="chosen" hidden>
+            <img id="preview" alt="">
+            <bdi id="filename"></bdi>
+            <span id="info" dir="ltr"></span>
+            <strong class="replace">Change image</strong>
+          </span>
+        </button>
+        <button type="button" id="clear" hidden aria-label="Remove image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+      </div>
+      <div class="fields">
+        <div>
+          <label class="label" for="amount">Target file size</label>
+          <div class="size">
+            <input id="amount" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="200" required>
+            <div class="units" role="radiogroup" aria-label="Size unit">
+              <label><input type="radio" name="unit" value="KB" checked><span>KB</span></label>
+              <label><input type="radio" name="unit" value="MB"><span>MB</span></label>
+            </div>
+          </div>
+        </div>
+        <fieldset>
+          <legend class="label">Output format</legend>
+          <div class="formats">
+            <label><input type="radio" name="format" value="jpeg" checked><span>JPG</span></label>
+            <label><input type="radio" name="format" value="png"><span>PNG</span></label>
+            <label><input type="radio" name="format" value="webp"><span>WebP</span></label>
+          </div>
+        </fieldset>
+      </div>
+      <button type="submit" id="save">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+        <span id="action">Resize and download</span>
+      </button>
+      <p id="message" role="status" aria-live="polite"></p>
+    </form>
+    <p class="privacy">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2.4"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14.5v2"/></svg>
+      Your image stays on your device. Nothing is uploaded.
+    </p>
+  </main>
+</body>
+</html>

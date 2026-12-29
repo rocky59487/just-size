@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="98" viewBox="0 0 124 98" fill="none">
+  <defs>
+    <filter id="paper" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#123d32" flood-opacity=".13"/>
+      <feDropShadow dx="0" dy="1" stdDeviation=".7" flood-color="#123d32" flood-opacity=".15"/>
+    </filter>
+    <clipPath id="frame"><rect x="24" y="23" width="76" height="54" rx="3"/></clipPath>
+  </defs>
+  <g transform="rotate(-12 55 43)" filter="url(#paper)">
+    <rect x="13" y="11" width="84" height="64" rx="7" fill="#fff"/>
+    <rect x="18" y="16" width="74" height="54" rx="3" fill="#a3d4ce"/>
+  </g>
+  <g transform="translate(6 1) rotate(8 62 50)" filter="url(#paper)">
+    <rect x="18" y="17" width="88" height="66" rx="7" fill="white"/>
+    <g clip-path="url(#frame)">
+      <path fill="#c5e9f5" d="M24 23h76v54H24z"/>
+      <circle cx="77" cy="39" r="8" fill="#ffba47"/>
+      <path d="M33 40c1-3 3.5-4 6.5-3.5 2.5-7.5 13.5-6 13.5 1 3 0 4 1 5 3H33Z" fill="#fff" fill-opacity=".84"/>
+      <path d="M18 60c16-3 26-16 39-12 17 5 19 14 44 12v20H19Z" fill="#6ec6a9"/>
+      <path d="M15 74c28-13 27 1 53-13 15-8 22-15 38-11v35H15Z" fill="#14866e"/>
+      <path d="M16 52c31 2 38 21 71 22l16 5v4H16Z" fill="#075e51"/>
+    </g>
+  </g>
+</svg>
