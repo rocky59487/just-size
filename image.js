@@ -101,8 +101,8 @@ async function compress(image, format, target) {
   const ctx = canvas.getContext("2d", {alpha: format !== "jpeg"});
   if (!ctx) throw new Error("memory");
   const budget = target - {jpeg: 0, png: 12, webp: 8}[format];
-  let width = image.naturalWidth;
-  let height = image.naturalHeight;
+  let width = image.naturalWidth || image.width;
+  let height = image.naturalHeight || image.height;
   try {
     while (width && height) {
       canvas.width = width;

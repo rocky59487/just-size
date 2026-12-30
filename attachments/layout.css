@@ -1,0 +1,40 @@
+.batch #pick { min-height: 232px; }
+.batch #drop.compact { border-width: 1px; border-radius: 10px; }
+.batch .compact #pick { min-height: 54px; padding: 12px; }
+#selection { text-align: start; margin-top: 12px; }
+.line, #files li { display: flex; align-items: center; }
+.line { justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+#count { font-weight: 600; font-size: 15px; }
+#reset, #total { font-size: 14px; color: var(--text); }
+#reset { min-height: 44px; }
+#files { margin: 0; padding: 0; max-height: 35vh; overflow: auto; border-block: 1px solid #dfe7e4; }
+#files li { gap: 12px; padding: 10px 0; }
+#files li + li { border-top: 1px solid #e6eeea; }
+.type { display: grid; place-items: center; width: 46px; height: 36px; border-radius: 6px; background: var(--tint); color: var(--dark); font-weight: 650; font-size: 12px; }
+.type.pdf { color: #aa382f; background: #fff0ec; }
+.detail { flex: 1; min-width: 0; }
+.name { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 15px; font-weight: 550; }
+.sizes { display: block; margin-top: 4px; color: var(--text); font-size: 14px; }
+.remove, .one { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 8px; }
+.remove { color: var(--text); }
+.remove:hover, #reset:hover { color: #a93426; }
+.one { color: var(--green); background: var(--tint); }
+.one:hover { color: white; background: var(--green); }
+.one:focus-visible, .remove:focus-visible { outline-offset: -3px; }
+.target { margin: 26px 0 10px; }
+.target .label { margin: 0; }
+#total { font-variant-numeric: tabular-nums; }
+#message { line-height: 1.6; overflow-wrap: anywhere; }
+#save { margin-top: 24px; }
+#download { display: flex; }
+#tool[aria-busy="true"] button { cursor: wait; }
+@media (max-width: 640px) {
+  .batch #pick { min-height: 188px; }
+  .batch .compact #pick { min-height: 46px; }
+  #files li { gap: 7px; }
+  .type { width: 40px; font-size: 11px; }
+  .sizes { font-size: 13px; }
+  .target { margin-top: 20px; }
+  #save { margin-top: 20px; }
+  #total { font-size: 13px; }
+}
